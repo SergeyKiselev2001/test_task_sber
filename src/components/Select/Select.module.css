@@ -1,0 +1,91 @@
+.root {
+    position: relative;
+    display: flex;
+}
+
+.selectWrapper {
+    width: 250px;
+    height: 40px;
+    border-width: 0px;
+    padding: 0px;
+    margin: 0px;
+    cursor: pointer;
+    border: 1px solid #f0f0f0;
+    display: flex;
+    position: relative;
+}
+
+.input {
+  border-width: 0px;
+  height: 40px;
+  outline: none;
+  width: 100%;
+  padding: 0px;
+  box-sizing: border-box;
+  padding-left: 10px;
+  padding-right: 60px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+
+.input:focus, .input:hover {
+    height: 40px;
+    border-width: 0px;
+    outline: none;
+    padding-top: 10px;
+    padding-bottom: 9px;
+    border-bottom: 2px solid #0066cc;
+}
+
+
+.menu {
+    position: absolute;
+    left: 0px;
+    background-color: white;
+    width: 100%;
+    max-height: 250px;
+    min-height: 0px;
+    overflow-Y: scroll;
+    color: black;
+}
+
+.option {
+    padding: 3px;
+    cursor: pointer;
+}
+
+.option:hover {
+    background-color: #f0f0f0;
+}
+
+.selectWrapper:hover .clear {
+    visibility: visible;
+}
+
+.clear {
+    visibility: hidden;
+    position: absolute;
+    right: 40px;
+    top: 13px;
+    height: 14px;
+    width: 14px;
+}
+
+.close {
+    position: absolute;
+    right: 15px;
+    top: 13px;
+    height: 10px;
+    width: 10px;
+    padding: 2px;
+    transform: rotate(180deg);
+}
+
+.focusedOption {
+    background-color: #e8e8e8;
+}
+
+.selectedOption {
+    background-color: #dedede !important;
+}

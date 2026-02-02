@@ -1,0 +1,21 @@
+.button {
+    border-radius: 3px;
+    border: 1px solid #0066cc;
+    color: #0066cc;
+
+    padding: 10px;
+    cursor: pointer;
+    box-sizing: border-box;
+    height: 40px;
+}
+
+.button:hover {
+    border-width: 2px;
+    padding: 9px;
+}
+
+.button:focus {
+    outline: none;
+    border-width: 2px;
+    padding: 9px;
+}

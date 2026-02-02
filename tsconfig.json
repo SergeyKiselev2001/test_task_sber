@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES6",                        // На какой стандарт JS транслируем
+    "module": "ESNext",                     // Модульная система
+    "lib": ["DOM", "DOM.Iterable", "ESNext"], 
+    "allowJs": true,                        // Разрешает JS файлы
+    "skipLibCheck": true,                   // Пропуск проверки типов в node_modules
+    "esModuleInterop": true,                // Для корректного импорта commonjs модулей
+    "allowSyntheticDefaultImports": true,   // Импорт default из модулей без default
+    "strict": true,                         // Включаем строгую типизацию
+    "forceConsistentCasingInFileNames": true,
+    "moduleResolution": "Node",
+    "resolveJsonModule": true,              // Импорт JSON файлов
+    "isolatedModules": true,
+    "noEmit": false,                        // <--- обязательно false для Webpack   
+    "jsx": "react-jsx"                      // Новый JSX трансформ для React 17+
+  },
+  "include": ["src"],                        // Какие файлы компилировать
+  "exclude": ["node_modules", "dist"]        // Что исключить
+}
