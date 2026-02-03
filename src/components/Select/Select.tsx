@@ -158,6 +158,7 @@ export const Select = ({ items, onSelect }: Props) => {
           ref={menuRef}
           style={{...(menuDown ? { top: "44px" } : { top: topMargin })}}
         >
+          {/* Тут в целом можно и виртуализацию сделать, но на 1000 элементах лагов нет */}
           {itemsToShow.map(({ name, value }, index) => (
             <div
               key={value}
